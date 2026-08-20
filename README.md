@@ -1,3 +1,3 @@
 # Arch-Linux
 
-This is my configuration files for arch with 3 monitors.
+Full setup and dotfiles configuration for Hyprland on Arch linux
